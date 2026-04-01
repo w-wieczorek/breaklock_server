@@ -26,18 +26,18 @@ Przykład:
     cmake -B build -DCMAKE_TOOLCHAIN_FILE=<vcpkg>/scripts/buildsystems/vcpkg.cmake
     cmake --build build --config Release
 
-### Bez menedzera paketow
+### Bez menedżera pakietów
 
-Pobierz naglowki standalone ASIO (https://think-async.com/Asio/)
-i umiesC je w third_party/asio/include/, nastepnie:
+Pobierz nagłówki standalone ASIO (https://think-async.com/Asio/)
+i umieść je w third_party/asio/include/, następnie:
 
     cmake -B build && cmake --build build
 
-## Protokol (skrot)
+## Protokół (skrót)
 
     S→C  HELLO BREAKLOCK 1 / BOARD n n / LENGTH n / NUMBERS 1 n² / DISTINCT YES / ENDHELLO
     C→S  TRY a b c …   |  QUIT
     S→C  RESULT hits exact  |  SOLVED attempts  |  ERROR code MSG
 
-Kody bledow: 100 BAD_FORMAT, 101 DUPLICATE_DOTS, 102 OUT_OF_RANGE, 103 WRONG_LENGTH.
-Bledna wiadomosc nie zuzywa proby.
+Kody błędów: 100 BAD_FORMAT, 101 DUPLICATE_DOTS, 102 OUT_OF_RANGE, 103 WRONG_LENGTH.
+Błędna wiadomość nie zużywa próby.
